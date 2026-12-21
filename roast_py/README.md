@@ -308,6 +308,15 @@ part was ported from MATLAB, and how it was checked.
 
 ### Layout
 
+[`docs/code_structure.png`](docs/code_structure.png) maps the whole
+pipeline as a tree: what each part does and the function that does it,
+from `roast()` down four more levels. It is also in
+[`docs/code_structure.pdf`](docs/code_structure.pdf) and as an editable
+PowerPoint slide, [`docs/code_structure.pptx`](docs/code_structure.pptx).
+All three come from `docs/draw_code_structure.py` (needs matplotlib and
+python-pptx); update its `TREE` when the code changes, then run
+`python docs/draw_code_structure.py`.
+
 | Module | Ports |
 |---|---|
 | `roast_py/roast.py` | `roast.m`: the six steps, tags and resuming |
